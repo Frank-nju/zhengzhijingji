@@ -1,1 +1,62 @@
 record_date,category,sku_model,capacity_spec,region,platform,price_tier,price_cny,promo_or_stock_note,source_ref,recorder_handle,verified_by
+2025-03-14,DRAM_PC,金百达 银爵/刃 DDR5 6000,32GB (16GBx2) DDR5 6000,CN,JD_via_SMZDM,retail_listing,705,详情页核验; 活动售价705元; 已售罄,https://www.smzdm.com/p/143379935/,Frank-nju,smzdm_detail_verified
+2025-03-14,DRAM_PC,金百达 银爵/刃 DDR5 6000,32GB (16GBx2) DDR5 6000,CN,JD_via_SMZDM,retail_checkout,675,详情页核验; 满300减30元,https://www.smzdm.com/p/143379935/,Frank-nju,smzdm_detail_verified
+2025-08-28,DRAM_PC,金百达 银爵 DDR5 6000 CL36 国产颗粒,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,665,详情页核验; 活动售价665元; 已过期,https://www.smzdm.com/p/156568080/,Frank-nju,smzdm_detail_verified
+2025-08-28,DRAM_PC,金百达 银爵 DDR5 6000 CL36 国产颗粒,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_checkout,645,详情页核验; 满200减20元,https://www.smzdm.com/p/156568080/,Frank-nju,smzdm_detail_verified
+2025-12-20,DRAM_PC,金百达 星刃 DDR5 6000 C28,32GB (16GBx2) DDR5 6000 CL28,CN,JD_via_SMZDM,retail_listing,2589,详情页核验; 子型号换代/低时序C28; 页面原价2589元,https://www.smzdm.com/p/164979409/,Frank-nju,smzdm_detail_verified
+2025-12-20,DRAM_PC,金百达 星刃 DDR5 6000 C28,32GB (16GBx2) DDR5 6000 CL28,CN,JD_via_SMZDM,retail_checkout,2549,详情页核验; 实付2549元; 已过期,https://www.smzdm.com/p/164979409/,Frank-nju,smzdm_detail_verified
+2026-02-27,DRAM_PC,金百达 白刃 C36 DDR5 6000,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,2879,详情页核验; 活动售价2879元,https://www.smzdm.com/p/169324533/,Frank-nju,smzdm_detail_verified
+2026-02-27,DRAM_PC,金百达 白刃 C36 DDR5 6000,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_checkout,2779,详情页核验; 满1000减100券; 42天新低,https://www.smzdm.com/p/169324533/,Frank-nju,smzdm_detail_verified
+2026-04-11,DRAM_PC,金百达 白色 海力士A-die DDR5 6000,32GB (16GBx2) DDR5 6000,CN,JD_via_SMZDM,retail_listing,3099,详情页核验; 活动售价3099元; 实付3099元,https://www.smzdm.com/p/172032235/,Frank-nju,smzdm_detail_verified
+2026-10-10,DRAM_PC,金百达 白刃 DDR5 6000 国产颗粒,32GB (16GBx2) DDR5 6000,CN,JD_via_SMZDM,retail_listing,3998,详情页核验; 页面价3998元,https://www.smzdm.com/p/183731220/,Frank-nju,smzdm_detail_verified
+2026-10-10,DRAM_PC,金百达 白刃 DDR5 6000 国产颗粒,32GB (16GBx2) DDR5 6000,CN,JD_via_SMZDM,retail_checkout,3798,详情页核验; 满500减200元后3798元(PLUS/部分用户3699元),https://www.smzdm.com/p/183731220/,Frank-nju,smzdm_detail_verified
+2026-10-29,DRAM_PC,金百达 黑刃 RGB DDR5 6000 CL36 海力士M-die,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,3998,详情页核验; 活动售价3998元,https://www.smzdm.com/p/184980407/,Frank-nju,smzdm_detail_verified
+2026-10-29,DRAM_PC,金百达 黑刃 RGB DDR5 6000 CL36 海力士M-die,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_checkout,3699,详情页核验; 满599减200等活动实付3699元,https://www.smzdm.com/p/184980407/,Frank-nju,smzdm_detail_verified
+2025-05-31,DRAM_PC,芝奇 焰锋戟 RGB灯条 (AMD EXPO/C30),32GB (16GBx2) DDR5 6000 CL30,CN,JD_via_SMZDM,retail_listing,1099,详情页核验; 无额外用券备注,https://www.smzdm.com/p/149473947/,Frank-nju,smzdm_detail_verified
+2025-11-10,DRAM_PC,芝奇 焰锋戟 RGB灯条 (AMD EXPO/C30),32GB (16GBx2) DDR5 6000 CL30,CN,JD_via_SMZDM,retail_listing,2099,详情页核验; 活动售价2099元,https://www.smzdm.com/p/162072514/,Frank-nju,smzdm_detail_verified
+2026-10-14,DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,4099,详情页核验; 2026迭代款焰锋戟X; 活动售价4099元,https://www.smzdm.com/p/183957858/,Frank-nju,smzdm_detail_verified
+2026-10-14,DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_checkout,4052,详情页核验; 满200减25券实付4052元; 32天新低,https://www.smzdm.com/p/183957858/,Frank-nju,smzdm_detail_verified
+2026-10-28,DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,4099,详情页核验; 页面价4099元,https://www.smzdm.com/p/184918372/,Frank-nju,smzdm_detail_verified
+2026-10-28,DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_checkout,4074,详情页核验; 满200减25券实付4074元,https://www.smzdm.com/p/184918372/,Frank-nju,smzdm_detail_verified
+2026-11-23,DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,3879,详情页核验; 页面价3879元; 实付3879元,https://www.smzdm.com/p/186603650/,Frank-nju,smzdm_detail_verified
+2026-11-30,DRAM_PC,芝奇 焰锋戟系列 DDR5 6000,32GB (16GBx2) DDR5 6000,CN,JD_SelfOperated_via_SMZDM,retail_listing,3869,详情页核验; 明确标注京东自营; 活动售价3869元,https://www.smzdm.com/p/187026783/,Frank-nju,smzdm_detail_verified
+2025-05-08,DRAM_PC,美商海盗船 复仇者马甲 暗区突围联名 DDR5 6000 Z36,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,749,详情页核验; 活动售价749元; 实付749元,https://www.smzdm.com/p/147365087/,Frank-nju,smzdm_detail_verified
+2026-11-19,DRAM_PC,美商海盗船 复仇者 DDR5 6000 C30 (XMP/EXPO),32GB (16GBx2) DDR5 6000 CL30,CN,JD_via_SMZDM,retail_listing,4399,详情页核验; 不同时序C30对比参考; 活动售价4399元,https://www.smzdm.com/p/186412009/,Frank-nju,smzdm_detail_verified
+2026-11-19,DRAM_PC,美商海盗船 复仇者 DDR5 6000 C30 (XMP/EXPO),32GB (16GBx2) DDR5 6000 CL30,CN,JD_via_SMZDM,retail_checkout,4352.01,详情页核验; 满200减25券 + PLUS立减21.99元,https://www.smzdm.com/p/186412009/,Frank-nju,smzdm_detail_verified
+2025-03-20,DRAM_PC,光威 龙武-弈 长鑫颗粒 DDR5 6000 C36,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM_Search,retail_listing,975.04,仅搜索卡片核验(待补详情页复核),https://www.smzdm.com/p/143885481/,Frank-nju,smzdm_search_card_pending
+2025-07-05,DRAM_PC,光威 龙武-弈 长鑫颗粒 DDR5 6000 C36,32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM_Search,retail_checkout,975.04,仅搜索卡片核验(需用券; 待补详情页复核),https://www.smzdm.com/p/152541891/,Frank-nju,smzdm_search_card_pending
+2025-02-18,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,949,详情页核验; 国产长江存储颗粒; 活动售价949元,https://www.smzdm.com/p/141384464/,Frank-nju,smzdm_detail_verified
+2025-02-18,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,831.28,详情页核验; 满200-20 + 满1000-100 + PLUS立减4.74 + 凑单预售品,https://www.smzdm.com/p/141384464/,Frank-nju,smzdm_detail_verified
+2025-05-31,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,948,详情页核验; 活动售价948元,https://www.smzdm.com/p/149466841/,Frank-nju,smzdm_detail_verified
+2025-05-31,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,798.46,详情页核验; 西安消费券500-50 + 满1元打9折 + PLUS立减4.74,https://www.smzdm.com/p/149466841/,Frank-nju,smzdm_detail_verified
+2025-08-08,SSD_Client,致态 TiPlus7100 黑神话悟空联名版,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_checkout,882.55,仅搜索卡片核验; 联名版区分标注; 51天新低,https://www.smzdm.com/p/155116620/,Frank-nju,smzdm_search_card_pending
+2025-10-08,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,969,详情页核验; 活动售价969元,https://www.smzdm.com/p/159231874/,Frank-nju,smzdm_detail_verified
+2025-10-08,SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,869,详情页核验; 首单礼金10 + PLUS 800-80; 44天新低,https://www.smzdm.com/p/159231874/,Frank-nju,smzdm_detail_verified
+2025-11-28,SSD_Client,致态 TiPlus7100 黑神话悟空联名版,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,1199,仅搜索卡片核验; 部分地区无货,https://www.smzdm.com/p/163421628/,Frank-nju,smzdm_search_card_pending
+2026-07-20,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,2159,详情页核验; 2025年11月Xtacking4.0换代型号独立记录; 活动售价2159元,https://www.smzdm.com/p/178952825/,Frank-nju,smzdm_detail_verified
+2026-07-20,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,1949,详情页核验; 实付1949元; 32天新低,https://www.smzdm.com/p/178952825/,Frank-nju,smzdm_detail_verified
+2026-10-30,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,1899,详情页核验; 活动售价1899元(较7月高点回调),https://www.smzdm.com/p/185098346/,Frank-nju,smzdm_detail_verified
+2026-10-30,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,1885,详情页核验; 满10减2 + PLUS立减9.87; 134天新低,https://www.smzdm.com/p/185098346/,Frank-nju,smzdm_detail_verified
+2026-11-11,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_checkout,1780.2,仅搜索卡片核验; 双11需用券; 293天新低,https://www.smzdm.com/p/185937203/,Frank-nju,smzdm_search_card_pending
+2026-11-23,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,1959,详情页核验; 京东好价1959元,https://www.smzdm.com/p/186596945/,Frank-nju,smzdm_detail_verified
+2026-12-07,SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,1899,仅搜索卡片核验; 26天新低,https://www.smzdm.com/p/187405541/,Frank-nju,smzdm_search_card_pending
+2025-02-18,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,1299,详情页核验; 国际原厂固定型号; 活动售价1299元,https://www.smzdm.com/p/141413052/,Frank-nju,smzdm_detail_verified
+2025-02-18,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,1099.69,详情页核验; 哈尔滨消费券2000-200 + 200-20 + PLUS500-40 + 凑单 + 返E卡50,https://www.smzdm.com/p/141413052/,Frank-nju,smzdm_detail_verified
+2025-06-15,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,1299,详情页核验; 618期间活动售价1299元,https://www.smzdm.com/p/150881005/,Frank-nju,smzdm_detail_verified
+2025-06-15,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_checkout,1082.61,详情页核验; 满800减80券 + 满1元打9折,https://www.smzdm.com/p/150881005/,Frank-nju,smzdm_detail_verified
+2025-09-15,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_checkout,1239,仅搜索卡片核验; 京东百亿补贴,https://www.smzdm.com/p/157821375/,Frank-nju,smzdm_search_card_pending
+2025-11-15,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,1399,仅搜索卡片核验; 双11后上行拐点,https://www.smzdm.com/p/162483385/,Frank-nju,smzdm_search_card_pending
+2026-01-14,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,1899,详情页核验; 页面显示1899元(已过期),https://www.smzdm.com/p/166649428/,Frank-nju,smzdm_detail_verified
+2026-05-22,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,2699,仅搜索卡片核验; 待补详情页复核,https://www.smzdm.com/p/174803052/,Frank-nju,smzdm_search_card_pending
+2026-09-11,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,2649,仅搜索卡片核验; 85天新低,https://www.smzdm.com/p/182110035/,Frank-nju,smzdm_search_card_pending
+2026-09-26,SSD_Client,三星 990 PRO (自带散热片版),2TB PCIe 4.0 NVMe M.2 With Heatsink,CN,JD_via_SMZDM_Search,retail_listing,2799,仅搜索卡片核验; 散热片版单列不与无散热片版混同,https://www.smzdm.com/p/182998944/,Frank-nju,smzdm_search_card_pending
+2026-10-05,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,2499,仅搜索卡片核验; 待补详情页复核,https://www.smzdm.com/p/183463934/,Frank-nju,smzdm_search_card_pending
+2026-10-17,SSD_Client,三星 990 PRO (自带散热片版),2TB PCIe 4.0 NVMe M.2 With Heatsink,CN,JD_via_SMZDM_Search,retail_listing,2771,仅搜索卡片核验; 散热片版单列,https://www.smzdm.com/p/184147930/,Frank-nju,smzdm_search_card_pending
+2026-12-01,SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM_Search,retail_listing,2899,仅搜索卡片核验; 12月仍处高位(对照国产致态回调分化),https://www.smzdm.com/p/187077161/,Frank-nju,smzdm_search_card_pending
+2025-03-13,GPU_Consumer,微星 RTX 5070 12G 万图师 (VENTUS 3X OC),12GB GDDR7,CN,JD_via_SMZDM_Search,retail_listing,4999,仅搜索卡片核验; 辅助案例; 首发月基准价,https://www.smzdm.com/p/143257250/,Frank-nju,smzdm_search_card_pending
+2025-11-10,GPU_Consumer,微星 白魔龙 GeForce RTX 5070 12G GAMING TRIO OC WHITE,12GB GDDR7,CN,JD_via_SMZDM_Search,retail_checkout,5099,仅搜索卡片核验; 需用券; 魔龙定位高于万图师,https://www.smzdm.com/p/161998340/,Frank-nju,smzdm_search_card_pending
+2026-09-28,GPU_Consumer,微星 魔龙 RTX 5070 12G GAMING TRIO OC,12GB GDDR7,CN,JD_via_SMZDM_Search,retail_listing,8599,仅搜索卡片核验; 需二次核对是否为京东自营/第三方,https://www.smzdm.com/p/183104452/,Frank-nju,smzdm_search_card_pending
+2026-11-30,GPU_Consumer,微星 魔龙 GeForce RTX 5070 12G GAMING TRIO OC,12GB GDDR7,CN,JD_via_SMZDM_Search,retail_listing,8599,仅搜索卡片核验; 需二次核对是否为京东自营/第三方,https://www.smzdm.com/p/187029048/,Frank-nju,smzdm_search_card_pending
+2026-12-12,GPU_Consumer,微星 魔龙 GeForce RTX 5070 12G GAMING TRIO OC,12GB GDDR7,CN,JD_via_SMZDM_Search,retail_checkout,7999,仅搜索卡片核验; 双12需用券,https://www.smzdm.com/p/187721300/,Frank-nju,smzdm_search_card_pending
+2026-12-14,GPU_Consumer,微星 魔龙 GeForce RTX 5070 12G GAMING TRIO OC,12GB GDDR7,CN,JD_via_SMZDM_Search,retail_listing,8599,仅搜索卡片核验; 采集当日11:42发布,https://www.smzdm.com/p/187812710/,Frank-nju,smzdm_search_card_pending
+2026-12-12,GPU_Consumer,影驰 名人堂 GeForce RTX 5070 Ti HOF Pro 黑魂 OC,16GB GDDR7,CN,JD_via_SMZDM_Search,retail_listing,12999,仅搜索卡片核验; 高阶非公16GB显存参考,https://www.smzdm.com/p/187711890/,Frank-nju,smzdm_search_card_pending
