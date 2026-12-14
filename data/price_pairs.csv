@@ -1,0 +1,6 @@
+category,sku_model,capacity_spec,region,platform,price_tier,verified_by,dates_count,first_date,last_date,first_cny,last_cny,change_pct,source_csv_lines,first_source,last_source
+DRAM_PC,芝奇 焰锋戟 RGB灯条 (AMD EXPO/C30),32GB (16GBx2) DDR5 6000 CL30,CN,JD_via_SMZDM,retail_listing,smzdm_detail_verified,2,2025-05-31,2025-11-10,1099,2099,91.0,15 16,https://www.smzdm.com/p/149473947/,https://www.smzdm.com/p/162072514/
+DRAM_PC,芝奇 焰锋戟X RGB灯条 雾面黑 (AMD EXPO ULL/C36),32GB (16GBx2) DDR5 6000 CL36,CN,JD_via_SMZDM,retail_listing,smzdm_detail_verified,3,2026-10-14,2026-11-23,4099,3879,-5.4,17 19 21,https://www.smzdm.com/p/183957858/,https://www.smzdm.com/p/186603650/
+SSD_Client,致态 TiPlus7100,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,smzdm_detail_verified,3,2025-02-18,2025-10-08,949,969,2.1,28 30 33,https://www.smzdm.com/p/141384464/,https://www.smzdm.com/p/159231874/
+SSD_Client,致态 TiPlus7100s,2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,smzdm_detail_verified,3,2026-07-20,2026-11-23,2159,1959,-9.3,36 38 41,https://www.smzdm.com/p/178952825/,https://www.smzdm.com/p/186596945/
+SSD_Client,三星 990 PRO (无散热片),2TB PCIe 4.0 NVMe M.2,CN,JD_via_SMZDM,retail_listing,smzdm_detail_verified,3,2025-02-18,2026-01-14,1299,1899,46.2,43 45 49,https://www.smzdm.com/p/141413052/,https://www.smzdm.com/p/166649428/
