@@ -1,8 +1,12 @@
-# 谁能优先拿到算力，谁能选择退出？
+# 24 页涉华核查展开版大纲（已归档，请使用 16 页论文主体主大纲）
 
-**主讲 30 分钟（24 页，三人各 ~10 分钟），另备 27 分钟剪裁方案与 4 分 30 秒加时讨论。** 本文件为本组汇报的**唯一主大纲**（已吸纳 61 条京东固定型号公开记录的严格同款配对、四大云商 2026-09 未起租租约及三篇英文期刊的逐页涉华核查）。原选题与三篇期刊论文完整保留，以硬件价格变化与分化提出问题，每读完一篇均做一次中国材料核查。
+> **归档提示（2026-12-14）**：经小组讨论，课堂汇报回归“**开头引题 + 扎实解读三篇英文顶刊论文 + 结尾课程收束**”的清爽结构，涉华核查不再占用正片三分之一篇幅，而是留作 `docs/` 与 [qa_prep.md](../docs/qa_prep.md) 幕后备查。  
+> 👉 请直接使用仓库最新唯一主大纲：[**`slides/outline_16p.md`**](outline_16p.md)（16 页 / 28 分钟主讲）与对应逐字稿 [**`slides/script.md`**](script.md)。  
+> *(如需查阅本 24 页版本对应的旧逐字稿，可通过 `git show e5663c6:slides/script.md` 调取。)*
 
-逐字稿见 [讲稿](script.md)，统一编号与来源边界见 [证据台账](../data/evidence_ledger.md)（`[1]–[25]` 主线 + `[Q1]–[Q5]` 备查），深度专题见 [涉华核查](../docs/literature_notes/china_review.md)、[供货与迁移核查](../docs/literature_notes/supply_and_access.md) 与 [单篇精读卡](../docs/literature_notes/paper_cards.md)。
+---
+
+**原版说明（存档）**：主讲 30 分钟（24 页，三人各 ~10 分钟），另备 27 分钟剪裁方案与 4 分 30 秒加时讨论。数字与来源见 [证据台账](../data/evidence_ledger.md)、[涉华核查](../docs/literature_notes/china_review.md)、[供货与迁移核查](../docs/literature_notes/supply_and_access.md) 与 [单篇精读卡](../docs/literature_notes/paper_cards.md)。
 
 ---
 
