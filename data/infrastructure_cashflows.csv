@@ -1,0 +1,9 @@
+company,period_start,period_end,scope,unit,operating_cash_flow,cash_purchases_ppe,cash_purchases_to_ocf_pct,source_ledger_id
+Alphabet,2025-01-01,2025-09-30,global_consolidated,USD_million,112311,63596,56.6,4
+Alphabet,2026-01-01,2026-09-30,global_consolidated,USD_million,127149,131953,103.8,4
+Amazon,2025-01-01,2025-09-30,global_consolidated,USD_million,85055,92297,108.5,11
+Amazon,2026-01-01,2026-09-30,global_consolidated,USD_million,113841,175670,154.3,11
+Meta,2025-01-01,2025-09-30,global_consolidated,USD_million,79586,48308,60.7,15
+Meta,2026-01-01,2026-09-30,global_consolidated,USD_million,96873,83055,85.7,15
+Microsoft,2025-01-01,2025-09-30,global_consolidated,USD_million,124748,53218,42.7,14
+Microsoft,2026-01-01,2026-09-30,global_consolidated,USD_million,160120,106045,66.2,14

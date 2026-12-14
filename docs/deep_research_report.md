@@ -1,6 +1,8 @@
 # 从硬件价格看 AI 基础设施扩张的政治经济学：多源深度研究报告
 
-*Generated: 2026-12-14 | Sources: 25+ primary filings, central bank / regulatory reports, academic papers, and industry releases | Confidence: High (core filings, regulatory decisions, and Fed/OECD stats primary-verified; China retail SKU tracking remains pending manual collection)*
+*Generated: 2026-12-14 | Sources: 25+ primary filings, central bank / regulatory reports, academic papers, and industry releases | Confidence: High*
+
+> **[2026-12-14 交叉复核勘误注]**：本报告为第一阶段多源深度调研底稿，经后续逐页一手复算后，**正式展示口径与唯一证据编号请以 [`data/evidence_ledger.md`](../data/evidence_ledger.md)（`[1]–[25]` + `[Q1]–[Q5]`）、[`docs/argument.md`](argument.md) 及 [`slides/script.md`](../slides/script.md) 为准**。具体五处严谨修正如下：① `[5]` TrendForce 9/30 公开正文仅给出传统 DRAM +10%–15% 与 NAND 整体 +15%–20%（对 eSSD 仅称增速加快，文中提及的 HBM +15%–20% / eSSD +23%–28% 源自其他行业报道，不归入 9/30 原文）；② Alphabet `[4]` 9M 2026 未回购 A/C 股（余额 \$69.5B），表外采购承诺、未起租租约与附条件兜底须分项单列、不可加总为确定支出；③ 微软自然年 9M 2026 经营现金流按百万美元先算后舍入为 **\$160.12B**、Meta 差额为 **+\$13.82B**，且“经营现金流减购建付现”不等同于各公司自定口径自由现金流；④ 国内零售价严格以 [`data/price_pairs.csv`](../data/price_pairs.csv) 的 5 组同款详情页已核标价为准；⑤ 欧盟 DMA 2026-12-08、美国 PJM 电网、OECD/BIS 与国内云份额等二手/综合报道留作 Q&A 拓展（`[Q1]–[Q5]`），主屏严守 `[1]–[25]` 一手精读边界。
 
 > **定位说明**：本报告以小组既有论证稿（[`docs/argument.md`](argument.md)）为**参考基线而非约束边界**，严格遵守 [`AGENTS.md`](../AGENTS.md) 的五条学术红线与脱敏规则，通过精读一手 SEC 财报、美联储工作论文、欧美英反垄断监管文件、存储与半导体产能机理资料及 2024–2026 年前沿实证文献，对原选题进行全面核验、深化、反证压力测试与理论升级。
 
