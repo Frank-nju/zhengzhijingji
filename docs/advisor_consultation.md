@@ -14,15 +14,15 @@
 ## 二、导师正式反馈（2026-12）
 
 - **三篇核心文献**：**完全认可，保留三篇英文期刊作为比较阅读主体**，无需替换。
-- **汇报时长**：小组拥有**至少 27 分钟**的展示时间（可按 **30 分钟主讲 + 27 分钟精简预案 + 3 道加时讨论题** 准备，三人各约 10 分钟）。
-- **核心要求**：**批判性采纳英文论文中关于中国的观点**——先核原文与脚注实际覆盖范围，再以一手中国政策、技术文档与企业财报检验，不盲从西方中心叙事，也不以政策目标替代实际成效。
+- **汇报时长**：小组拥有**至少 27 分钟**的展示时间（现定稿 **16 页 / 28 分钟**主讲，三人分工 A 9:30 / B 9:00 / C 9:30，预留 2 分钟弹性）。
+- **阅读提醒**：阅读英文文献时对其中涉华观点保持批判性审视、不盲从单边叙述；**汇报正片仍坚持以三篇核心英文论文的扎实比较阅读为主体**，已整理的涉华核查与延伸材料保留在 `docs/` 与 [`qa_prep.md`](qa_prep.md) 作为幕后把关与课后问答备查。
 
 ---
 
-## 三、两版研究收敛定稿清单（2026-12-14）
+## 三、定稿自查清单（2026-12-14）
 
-- [x] 完成三篇英文论文全文精读、逐脚注涉华核查（[`china_review.md`](literature_notes/china_review.md)）与单篇精读卡（[`paper_cards.md`](literature_notes/paper_cards.md)）
+- [x] 完成三篇英文论文全文精读、单篇精读卡（[`paper_cards.md`](literature_notes/paper_cards.md)）与跨文本比较矩阵（[`comparison_matrix.md`](literature_notes/comparison_matrix.md)）
 - [x] 完成国内固定型号零售价采集（61 条 [`hardware_prices.csv`](../data/hardware_prices.csv)）及严口径同款标价复算（5 组 [`price_pairs.csv`](../data/price_pairs.csv)）
-- [x] 完成四大美系集团 2025–2026 精确百万美元现金流复算（[`infrastructure_cashflows.csv`](../data/infrastructure_cashflows.csv)）与未起租表外租约全景整理（[`hyperscalers_capex_2025_2026.csv`](../data/hyperscalers_capex_2025_2026.csv)）
-- [x] 统一全仓唯一证据台账编号（主屏 `[1]–[25]` + 备答 `[Q1]–[Q5]`，[`evidence_ledger.md`](../data/evidence_ledger.md)）
-- [x] 定稿 **24 页 / 30 分钟展示蓝图（[`slides/outline_24p.md`](../slides/outline_24p.md)）与完整逐字稿（[`slides/script.md`](../slides/script.md)）**，直接进入排练与 PPT 制图阶段
+- [x] 完成四大美系集团 2025–2026 精确百万美元现金流复算（[`infrastructure_cashflows.csv`](../data/infrastructure_cashflows.csv)）与未起租表外租约整理（[`hyperscalers_capex_2025_2026.csv`](../data/hyperscalers_capex_2025_2026.csv)）
+- [x] 统一全仓唯一证据台账编号（`[1]–[25]` + `[Q1]–[Q5]`，[`evidence_ledger.md`](../data/evidence_ledger.md)），并保留涉华核查（[`china_review.md`](literature_notes/china_review.md)）与 Q&A 备查（[`qa_prep.md`](qa_prep.md)）
+- [x] 定稿清爽回归论文主体的 **16 页 / 28 分钟主大纲（[`slides/outline_16p.md`](../slides/outline_16p.md)）与完整逐字稿（[`slides/script.md`](../slides/script.md)）**，直接进入排练与 PPT 制图阶段
