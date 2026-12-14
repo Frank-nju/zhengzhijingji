@@ -1,9 +1,11 @@
-# 从硬件价格看 AI 基础设施扩张的政治经济学
+# 16 页学术浓缩版大纲（已归档，请使用 18 页融合终稿）
 
-**主讲 28 分钟（16 页，三人分工：A 9:30 / B 9:00 / C 9:30），稳居“至少 27 分钟”区间并预留 2 分钟弹性。**  
-本文件为仓库**唯一主大纲**，回归课堂规范的**“现实切口 → 三篇英文顶刊论文扎实比较阅读 → 政治经济学课程概念收束”**结构：超过 80% 篇幅聚焦三篇核心论文的问题、方法、核心论证、互文对话与解释边界，辅以 3 组最贴合论点的精炼一手现实注脚；前期涉华核查与延伸材料保留在 `docs/` 与 [qa_prep.md](../docs/qa_prep.md) 作课后问答备查，不喧宾夺主。
+> **归档提示（2026-12-14）**：本 16 页版已与远端 `reading-29min` 18 页口播版强强融合，现统一使用仓库唯一主大纲 [**`slides/outline_18p.md`**](outline_18p.md)（18 页 / 29 分钟，A 9:40 / B 9:20 / C 10:00）与完整逐字稿 [**`slides/script.md`**](script.md)。  
+> *(如需查阅本 16 页版对应的旧逐字稿，可通过 `git show 0833398:slides/script.md` 调取。)*
 
-完整逐字稿见 [讲稿](script.md)，统一编号与来源边界见 [证据台账](../data/evidence_ledger.md)，单篇精读与课程概念映射见 [精读卡](../docs/literature_notes/paper_cards.md) 与 [比较矩阵](../docs/literature_notes/comparison_matrix.md)。
+---
+
+**原版说明（存档）**：主讲 28 分钟（16 页，三人分工：A 9:30 / B 9:00 / C 9:30）。统一编号与来源边界见 [证据台账](../data/evidence_ledger.md)，单篇精读与课程概念映射见 [精读卡](../docs/literature_notes/paper_cards.md) 与 [比较矩阵](../docs/literature_notes/comparison_matrix.md)。
 
 ---
 

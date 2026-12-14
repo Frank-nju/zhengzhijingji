@@ -1,6 +1,6 @@
-# 19 页 PPT 深度论证蓝图（已归档，请使用 16 页主大纲）
+# 19 页 PPT 深度论证蓝图（已归档，请使用 18 页融合终稿）
 
-> **归档提示（2026-12-14）**：本文件为早期 19 页版本，现已由仓库唯一主大纲 [**`slides/outline_16p.md`**](outline_16p.md)（16 页 / 28 分钟论文主体精读版）与完整逐字稿 [**`slides/script.md`**](script.md) 正式取代（另存档 24 页涉华核查版 [`outline_24p.md`](outline_24p.md) 与早期简版 [`outline_12p.md`](outline_12p.md)）。  
+> **归档提示（2026-12-14）**：本文件为早期 19 页版本，现已由仓库唯一主大纲 [**`slides/outline_18p.md`**](outline_18p.md)（18 页 / 29 分钟融合终稿）与完整逐字稿 [**`slides/script.md`**](script.md) 正式取代（另存档 [`outline_16p.md`](outline_16p.md)、[`outline_24p.md`](outline_24p.md) 与 [`outline_12p.md`](outline_12p.md)）。  
 > **勘误说明**：本归档文件中原存在两处十倍单位笔误（P5、P10）、一处时长汇总误算（P4–P11 实为 14.0 min）及 P2 零售价跨 SKU 串联过强表述，已于下方原地修正，避免后续误引。
 
 ---
