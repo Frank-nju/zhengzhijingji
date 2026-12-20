@@ -2,7 +2,7 @@
 
 **主讲 29 分钟，问答另计。** 本文件为仓库**唯一主大纲**，融合了清爽的“三篇英文顶刊论文分篇精读”口播节奏与《政治经济学原理》核心范畴及关键一手财报印证。三人分工极其均衡：**A 9:40（开场 + 第一篇）、B 9:20（第二篇）、C 10:00（第三篇 + 收束）**；三篇各自保持“背景与问题 → 方法 → 核心论证 → 现实检验与评价”的工整节奏。
 
-完整逐字稿见 [讲稿](script.md)，三篇文献与 DOI 见 [文献目录](../literature/README.md)，统一编号与边界见 [证据台账](../data/evidence_ledger.md)，课后延伸问答见 [Q&A 备查](../docs/qa_prep.md)。
+完整逐字稿见 [讲稿](script.md)，PPT 视觉构图与 `huashu-design` 模板选型见 [制作规格](ppt_design_plan.md)，三篇文献与 DOI 见 [文献目录](../literature/README.md)，统一编号与边界见 [证据台账](../data/evidence_ledger.md)，课后延伸问答见 [Q&A 备查](../docs/qa_prep.md)。
 
 ---
 
