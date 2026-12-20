@@ -18,6 +18,7 @@
 | :--- | :--- | :--- |
 | [`slides/outline_18p.md`](slides/outline_18p.md) | **唯一主大纲（18 页 / 29 分钟融合终稿，A 9:40 / B 9:20 / C 10:00）**，每篇 5 页工整精读 + 精炼一手财报与课程范畴收束 | **主线终稿** |
 | [`slides/script.md`](slides/script.md) | **18 页完整逐字讲稿**（1-to-1 对应 `outline_18p.md`，融合自然课堂口播文风与课程政经概念） | **主线终稿** |
+| [`slides/ppt_design_plan.md`](slides/ppt_design_plan.md) | **18 页 PPT 视觉制作规格与 `huashu-design` 三方向模板选型方案** | 待选定方向开工 |
 | [`slides/outline_16p.md`](slides/outline_16p.md) · [`outline_24p.md`](slides/outline_24p.md) · [`outline_20p.md`](slides/outline_20p.md) · [`outline_12p.md`](slides/outline_12p.md) | 历史迭代版本（已标注归档跳转） | 已归档 |
 
 ### 2. 文献精读、论证底稿与 Q&A 备查
