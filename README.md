@@ -16,9 +16,9 @@
 
 | 路径 | 用途 | 当前状态 |
 | :--- | :--- | :--- |
-| [`slides/outline_18p.md`](slides/outline_18p.md) | **唯一主大纲（18 页 / 29 分钟融合终稿，A 9:40 / B 9:20 / C 10:00）**，每篇 5 页工整精读 + 精炼一手财报与课程范畴收束 | **主线终稿** |
-| [`slides/script.md`](slides/script.md) | **18 页完整逐字讲稿**（1-to-1 对应 `outline_18p.md`，融合自然课堂口播文风与课程政经概念） | **主线终稿** |
-| [`slides/ppt_design_plan.md`](slides/ppt_design_plan.md) | **18 页 PPT 视觉制作规格与 `huashu-design` 三方向模板选型方案** | 待选定方向开工 |
+| [`slides/outline_18p.md`](slides/outline_18p.md) | **唯一主大纲（18 页 / 29 分钟融合终稿，A 9:40 / B 9:05 / C 10:15）**，每篇 5 页工整精读 + 精炼一手财报与极简收束 | **主线终稿** |
+| [`slides/script.md`](slides/script.md) | **18 页完整逐字讲稿**（1-to-1 对应 `outline_18p.md`，已按审阅意见压顺 P11/P17/P18 语速） | **主线终稿** |
+| [`slides/ppt_design_plan.md`](slides/ppt_design_plan.md) · [`slides/direction-approved.md`](slides/direction-approved.md) | **18 页 PPT 视觉制作规格（审阅修订版）与方向 B 确认记录** | **已定稿出片** |
 | [`slides/outline_16p.md`](slides/outline_16p.md) · [`outline_24p.md`](slides/outline_24p.md) · [`outline_20p.md`](slides/outline_20p.md) · [`outline_12p.md`](slides/outline_12p.md) | 历史迭代版本（已标注归档跳转） | 已归档 |
 
 ### 2. 文献精读、论证底稿与 Q&A 备查
@@ -62,7 +62,8 @@
 - [x] 完成三篇核心文献通读、单篇精读卡、跨文本比较矩阵与课堂阅读导引
 - [x] 完成全量一手实证核验（四大云商 + 美光 + Amazon 折旧 SEC 报表、英国 CMA 附录 I、61 条京东价格记录与 5 组严格同款配对）
 - [x] 融合两版优势，定稿 **18 页 / 29 分钟唯一主大纲（[`slides/outline_18p.md`](slides/outline_18p.md)）与完整逐字稿（[`slides/script.md`](slides/script.md)）**，并将涉华核查与延伸材料规整至 Q&A 备查层
-- [ ] **下一阶段（排练与制图）**：按 [`slides/script.md`](slides/script.md) 分工试讲计时（A `9:40` / B `9:20` / C `10:00`），基于 `data/*.csv` 绘制 3–4 张精简图表并制作最终 18 页演示文稿
+- [x] 完成三方向视觉盲选与去模板化升级，定稿方向 B（青灰宣纸 `#F1F2EE` + 深松墨 + 矿物蓝 + 节制朱砂）并在本地 `slides/build/` 产出 **18 页 HTML 演示版 + 矢量 PDF + 可编辑 `.pptx`**（全量 18 页通过 `design_lint` 0 红灯，PPTX 丢字校验通过）
+- [ ] **最后一步（课堂排练）**：三位同学按 [`slides/script.md`](slides/script.md) 配合演示文稿合练计时（A `9:40` / B `9:05` / C `10:15`）
 
 ---
 
