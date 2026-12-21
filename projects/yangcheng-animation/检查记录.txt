@@ -1,0 +1,13 @@
+Block 1 | architecture 14532 triangles | first trace f125 | settled 4 contours
+Block 2 | architecture 11996 triangles | first trace f250 | settled 6 contours
+Block 3 | architecture 37750 triangles | first trace f376 | settled 11 contours
+Block 4 | architecture 13340 triangles | first trace f501 | settled 3 contours
+Block 5 | architecture 34858 triangles | first trace f639 | settled 3 contours
+Block 6 | architecture 9564 triangles | first trace f764 | settled 3 contours
+Block 7 | architecture 32350 triangles | first trace f892 | settled 1 contours
+Block 8 | architecture 8022 triangles | first trace f1020 | settled 9 contours
+4567 pre-cue tests passed. 40 contours.
+f0 all RGB bytes identical with all glyph paths removed
+f20 all RGB bytes identical with all glyph paths removed
+f87 all RGB bytes identical with all glyph paths removed
+f124 all RGB bytes identical with all glyph paths removed
